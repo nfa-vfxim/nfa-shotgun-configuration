@@ -37,8 +37,8 @@ Root {
  colorManagement OCIO
  defaultViewerLUT "OCIO LUTs"
  workingSpaceLUT scene_linear
- monitorLut "ACES 2.0 - SDR 100 nits (Rec.709) (Rec.1886 Rec.709 - Display)"
- monitorOutLUT "ACES 2.0 - SDR 100 nits (Rec.709) (Rec.1886 Rec.709 - Display)"
+ monitorLut "ACES 2.0 - SDR 100 nits (Rec.709) (sRGB - Display)"
+ monitorOutLUT "ACES 2.0 - SDR 100 nits (Rec.709) (sRGB - Display)"
  int8Lut matte_paint
  int16Lut texture_paint
  logLut "Input - Generic - Cineon - Rec.709"
@@ -2570,7 +2570,7 @@ NoOp {
 Viewer {
  frame_range 1-100
  fps 25
- viewerProcess "ACES 2.0 - SDR 100 nits (Rec.709) (Rec.1886 Rec.709 - Display)"
+ viewerProcess "ACES 2.0 - SDR 100 nits (Rec.709) (sRGB - Display)"
  render_settings_schema false
  monitorOutNDISenderName "NukeX - ShotGridTemplate - Viewer1"
  name Viewer1
